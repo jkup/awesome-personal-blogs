@@ -145,6 +145,7 @@
 - [Omar Bahareth](https://omar.engineer/)
 - [Paolo Melchiorre](https://www.paulox.net/)
 - [Paul Hubbard](https://ultracrepidarian.phfactor.net/)
+- [Perrin Yong](https://perrinyong.com/en/)
 - [Peter Bengtsson](https://www.peterbe.com/)
 - [Peter Thaleikis](https://peterthaleikis.com/)
 - [PC Maffey](https://www.pcmaffey.com/)
