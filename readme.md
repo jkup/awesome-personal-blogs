@@ -36,6 +36,7 @@
 - [Christian Fei](https://christianfei.com/)
 - [Colin Cummings](https://colinrcummings.github.io/blog/)
 - [Dan Abramov](https://overreacted.io/)
+- [Daniel Chen](https://www.gaoqiangq.cn/)
 - [Daniel Lemay](https://www.dslemay.com/)
 - [Daniel Lo Nigro](https://d.sb/blog)
 - [Darren Jennings](https://guuu.io/)
